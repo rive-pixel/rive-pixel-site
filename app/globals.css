@@ -242,9 +242,7 @@ main:focus {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: color-mix(in srgb, var(--papier) 92%, transparent);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  background: var(--papier);
 }
 .entete .wrap {
   display: flex;
@@ -300,9 +298,12 @@ main:focus {
   right: 0;
   top: 100%;
   background: var(--papier);
-  border-bottom: 1px solid var(--filet);
+  height: calc(100dvh - 68px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 8px 20px 24px;
   display: grid;
+  align-content: start;
   gap: 16px;
 }
 .menu-panneau[hidden] {

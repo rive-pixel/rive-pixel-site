@@ -74,7 +74,7 @@ export const labels = {
 export const hero = {
   place: "Studio web à Genève",
   title: "Les commerces locaux méritent de grands sites.",
-  lead: "Nous faisons le site de votre commerce : trouvé sur Google, compris en quelques secondes sur un téléphone, réservé ou appelé.",
+  lead: "Nous faisons le site de votre commerce : trouvé sur Google, clair en quelques secondes sur un téléphone, pour que vos clients réservent ou vous appellent.",
   // The two short facts under the buttons.
   facts: [
     { label: "Sites", value: `dès ${startingPrice}`, note: "en francs, hors TVA" },
@@ -153,7 +153,7 @@ export const works: Work[] = [
     slug: "simpleje",
     name: "SimpleJE",
     summary:
-      "Le site d’une couturière de seconde main à Lausanne et de son défilé solidaire. La collecte : CHF 32'305 de 137 donateurs.",
+      "Le site d’une artiste couturière lausannoise qui travaille la seconde main, et de son défilé solidaire. La collecte : CHF 32'305 de 137 donateurs.",
     kind: "Site d’événement et de collecte",
     url: "https://simpleje.ch",
     urlLabel: "simpleje.ch",
@@ -221,7 +221,7 @@ const packages: Package[] = [
     price: "3'900.-",
     delay: "En ligne en 3 à 5 semaines",
     includes: [
-      "Tout Vitrine",
+      "Tout Vitrine, plus :",
       "Réservation ou commande : Salonkee, Calendly, TheFork… ou intégrée",
       "Carte ou prestations tenues à jour",
     ],
@@ -231,7 +231,7 @@ const packages: Package[] = [
     forWhom: "Une boutique en ligne, un outil web.",
     priceText: "Sur devis",
     delay: "Délai fixé dans la proposition",
-    includes: ["Construit pour le besoin", "Prix fixé après un premier rendez-vous"],
+    includes: ["Construit pour le besoin", "Prix fixe, donné après un premier rendez-vous"],
   },
 ];
 
@@ -258,13 +258,13 @@ export const offer = {
 
 export const method = {
   title: "Méthode",
-  lead: "Quatre étapes. Vous connaissez le prix avant que l’on construise, et vous voyez le site chaque semaine.",
+  lead: "Quatre étapes. Vous connaissez le prix avant que nous construisions, et vous voyez le site chaque semaine.",
   stepWord: "Étape", // shown before each step number
   steps: [
     { name: "Rencontre", text: "Ce dont votre commerce a besoin, et qui sont vos clients." },
     { name: "Proposition", text: "Un design et un prix fixe, avant de construire quoi que ce soit." },
     { name: "Construction", text: "Montrée chaque semaine sur un vrai lien, que vous ouvrez sur votre téléphone." },
-    { name: "Mise en ligne", text: "Puis le suivi : on reste là après." },
+    { name: "Mise en ligne", text: "Puis le suivi : nous restons joignables pour les questions et les changements." },
   ],
 };
 
@@ -288,7 +288,7 @@ export const team = {
 // The dark band at the bottom of the home page.
 export const contact = {
   title: "Parlons de votre commerce.",
-  lead: "Le premier rendez-vous est offert : 30 minutes, à Genève ou en vidéo.",
+  lead: "Le premier rendez-vous est gratuit : 30 minutes, à Genève ou en vidéo.",
   phoneLabel: "WhatsApp et téléphone",
   addressLabel: "Adresse",
 };
