@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>rive &amp; pixel.</title>
+  <style>
+    .vague { stroke: #0F2533; }
+    .point { fill: #1F8AA5; }
+    @media (prefers-color-scheme: dark) { .vague { stroke: #E6ECEA; } .point { fill: #4FB6CC; } }
+  </style>
+  <path class="vague" d="M2.6 21.2C6.6 12.8 11 12.8 15.1 18.7S23.8 24.6 27.4 15.8" fill="none" stroke-width="3.8" stroke-linecap="round"/>
+  <circle class="point" cx="27.3" cy="6.6" r="3.5"/>
+</svg>
