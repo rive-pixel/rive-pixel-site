@@ -10,7 +10,7 @@ you changed and what he will see.
 
 ## Run it
 
-First time on a new Mac: follow `SETUP.md`.
+First time on a new Mac: paste `SETUP-DANNY.md` from the agency's `rive-pixel/playbook` repo into Codex; it installs everything, this site included (`~/Projects/rive-pixel/rive-pixel-site`).
 
 ```
 pnpm i        # once, and after a dependency change
