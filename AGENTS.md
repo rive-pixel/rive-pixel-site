@@ -10,6 +10,8 @@ you changed and what he will see.
 
 ## Run it
 
+First time on a new Mac: follow `SETUP.md`.
+
 ```
 pnpm i        # once, and after a dependency change
 pnpm dev      # http://localhost:3000
@@ -66,6 +68,10 @@ Almost everything is in **`content/site.ts`**. Components in `components/` only 
   client data (invoices, contracts, personal phone numbers or e-mails of clients).
 - Images: real screenshots only, never tinted or cut; every image needs a French alt text.
 - If a request is unclear, ask Danny before guessing.
+
+## Before changing anything
+
+Run `git pull` first: Danny and Amine both change this site.
 
 ## Before pushing
 
