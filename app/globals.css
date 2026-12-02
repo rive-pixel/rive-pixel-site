@@ -811,20 +811,30 @@ main:focus {
 .danny {
   background: var(--eau);
   display: grid;
+  grid-template-columns: 40% 1fr;
   overflow: hidden;
 }
 .danny img {
   width: 100%;
   height: 100%;
-  aspect-ratio: 4 / 3;
+  min-height: 200px;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: 50% 30%;
 }
+/* Below 1100px the photo sits beside the name, at Amine's size; the number and buttons run full width under them. */
 .danny .contenu {
-  padding: 32px 24px;
-  display: flex;
-  flex-direction: column;
+  display: contents;
+}
+.danny .haut {
+  padding: 24px 20px;
+  align-self: end;
+  display: grid;
   gap: 6px;
+}
+.danny .contenu > div:last-child {
+  grid-column: 1 / -1;
+  padding: 0 24px 32px;
 }
 .nom-contact {
   font-size: clamp(24px, 0.8vw + 21px, 32px);
@@ -886,14 +896,21 @@ main:focus {
     grid-template-columns: 34% 1fr;
   }
   .danny img {
+    min-height: 0;
     aspect-ratio: auto;
   }
   .danny .contenu {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
     padding: 44px 40px;
   }
   .danny .haut {
-    display: grid;
-    gap: 6px;
+    padding: 0;
+    align-self: auto;
+  }
+  .danny .contenu > div:last-child {
+    padding: 0;
   }
   .amine {
     grid-template-columns: 46% 1fr;
