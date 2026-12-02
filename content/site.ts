@@ -1,16 +1,13 @@
 // Everything the site says lives in this file. Components only lay it out.
-// French copy, plain words. Prices in Swiss notation: 490.-  1'900.-
+// French copy, plain words. No prices on the site: they are given in the meeting (Amine, 2 Dec 2026).
 // Before : ; ? ! and inside « » French uses a narrow no-break space (U+202F); a normal space also works.
-// `pnpm check` validates prices, the phone number and that every image exists.
+// `pnpm check` validates the phone number, that no price is shown and that every image exists.
 
 // The public address of the site (canonical links, sitemap, social previews). No trailing slash.
 export const siteUrl = "https://rive-pixel.vercel.app";
 
 // The studio's name, written like the wordmark (lowercase, final dot drawn in blue by the logo).
 export const studioName = "rive & pixel";
-
-// The lowest price of the offer: shown in the first screen and on the Essentiel package.
-export const startingPrice = "490.-";
 
 // Danny's phone. `e164` is used for the call and WhatsApp links, the two others are shown.
 export const phone = {
@@ -38,12 +35,12 @@ export const owners = "Amine Benlaroui et Danny Petitguyot";
 export const seo = {
   title: "rive & pixel. Studio web à Genève",
   description:
-    "Studio web à Genève pour les commerces locaux. Sites dès 490.-, premier rendez-vous gratuit.",
+    "Studio web à Genève pour les commerces locaux. Premier rendez-vous gratuit.",
   // Short description for Google's business listing (structured data).
   businessDescription:
     "Sites web pour les commerces locaux de Genève et de Suisse romande : boutiques, restaurants, salons, artisans, cabinets.",
   // Alt text of the generated social preview image.
-  imageAlt: "rive & pixel. Les commerces locaux méritent de grands sites. Studio web à Genève, sites dès 490.-",
+  imageAlt: "rive & pixel. Les commerces locaux méritent de grands sites. Studio web à Genève",
 };
 
 // Menu at the top of every page. `id` is the section it scrolls to on the home page.
@@ -77,7 +74,7 @@ export const hero = {
   lead: "Nous faisons le site de votre commerce : trouvé sur Google, clair en quelques secondes sur un téléphone, pour que vos clients réservent ou vous appellent.",
   // The two short facts under the buttons.
   facts: [
-    { label: "Sites", value: `dès ${startingPrice}`, note: "en francs, hors TVA" },
+    { label: "En ligne dès", value: "1 semaine", note: "selon la formule" },
     { label: "Premier rendez-vous", value: "gratuit", note: "30 minutes, à Genève ou en vidéo" },
   ],
   // The two screens on the right (or below on a phone): a large one and a smaller one over its corner.
@@ -180,12 +177,10 @@ export const works: Work[] = [
   },
 ];
 
-// A package of the offer. `price` is a Swiss amount ("1'900.-"); `priceText` replaces it when there is no fixed price.
+// A package of the offer.
 export type Package = {
   name: string;
   forWhom: string;
-  price?: string;
-  priceText?: string;
   delay: string;
   includes: string[];
 };
@@ -195,7 +190,6 @@ const packages: Package[] = [
   {
     name: "Essentiel",
     forWhom: "Pour un commerce qui n’a pas encore de site.",
-    price: startingPrice,
     delay: "En ligne en 1 semaine",
     includes: [
       "Une page, pensée d’abord pour le téléphone",
@@ -206,7 +200,6 @@ const packages: Package[] = [
   {
     name: "Vitrine",
     forWhom: "Pour un commerce qui doit exister en ligne.",
-    price: "1'900.-",
     delay: "En ligne en 2 à 3 semaines",
     includes: [
       "Jusqu’à 5 pages, pensées d’abord pour le téléphone",
@@ -218,7 +211,6 @@ const packages: Package[] = [
   {
     name: "Réservation & commande",
     forWhom: "Pour un salon, un restaurant, un cabinet.",
-    price: "3'900.-",
     delay: "En ligne en 3 à 5 semaines",
     includes: [
       "Tout Vitrine, plus :",
@@ -229,22 +221,19 @@ const packages: Package[] = [
   {
     name: "Sur mesure",
     forWhom: "Une boutique en ligne, un outil web.",
-    priceText: "Sur devis",
     delay: "Délai fixé dans la proposition",
     includes: ["Construit pour le besoin", "Prix fixe, donné après un premier rendez-vous"],
   },
 ];
 
 export const offer = {
-  title: "Offre et prix",
+  title: "Offre",
   lead: "Un prix fixe, annoncé avant de commencer. Vous savez ce que vous payez et quand le site sera en ligne.",
-  fromWord: "dès", // shown before each price
   packages, // the four packages, defined above
   // The monthly care plan, under the packages.
   upkeep: {
     name: "Entretien",
-    price: "49.-",
-    per: "par mois, après la mise en ligne",
+    per: "Chaque mois, après la mise en ligne",
     text: "Hébergement, mises à jour, petites modifications chaque mois, et une vérification que le site reste en ligne.",
   },
   // The free first meeting, beside the care plan.
@@ -253,7 +242,6 @@ export const offer = {
     text: "30 minutes, à Genève ou en vidéo. On parle de votre commerce et de vos clients.",
     button: "Le réserver sur WhatsApp",
   },
-  note: "Prix en francs suisses, hors TVA. « Dès » : le prix final est fixé dans la proposition, avant tout travail.",
 };
 
 export const method = {
@@ -274,7 +262,7 @@ export const team = {
   // The large panel, built around the phone number.
   contactPerson: {
     name: "Danny Petitguyot",
-    role: "Dirige le studio. C’est lui qui vous répond et vous rencontre.",
+    role: "C’est lui qui vous répond et vous rencontre.",
     note: "Le premier rendez-vous est gratuit : 30 minutes, à Genève ou en vidéo.",
   },
   // The panel with a portrait (file in public/team/).

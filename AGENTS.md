@@ -24,7 +24,6 @@ Almost everything is in **`content/site.ts`**. Components in `components/` only 
 
 | To change… | Edit |
 |---|---|
-| A price | `content/site.ts`: `startingPrice` (Essentiel and the first screen), `packages[].price`, `offer.upkeep.price` |
 | A package (name, for whom, delay, what is included) | `content/site.ts`: `packages` |
 | The free first meeting text | `content/site.ts`: `offer.firstMeeting` |
 | Phone number | `content/site.ts`: `phone` (all three fields, same number) |
@@ -58,7 +57,7 @@ Almost everything is in **`content/site.ts`**. Components in `components/` only 
 ## Rules
 
 - **Copy in French, plain words.** Short sentences, no "seamless", no stacked adjectives, no hype.
-- **Swiss price notation**: `490.-`, `1'900.-`, `49.-` (the test refuses anything else).
+- **No prices on the site**: they are given in the first meeting (the test refuses an amount in `content/site.ts`).
 - **Never invent facts, clients, numbers or quotes.** Only real, live client sites, described with
   what is true. If you do not know a fact, ask Danny.
 - **Keep the design system** in `brand/README.md`: do not change colours, fonts or layout unless
@@ -77,7 +76,7 @@ Run `git pull` first: Danny and Amine both change this site.
 ## Before pushing
 
 1. Run `pnpm check` and fix everything it reports.
-2. Commit with a clear message saying what changed (`Vitrine price: 2'100.-`).
+2. Commit with a clear message saying what changed (`Vitrine: one more included item`).
 3. Push to `main`. The site is live about a minute later at the URL above; open it on a phone to check.
 
 <!-- BEGIN:nextjs-agent-rules -->

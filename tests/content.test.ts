@@ -5,10 +5,8 @@ import { join } from "node:path";
 import { test } from "node:test";
 import {
   hero,
-  offer,
   phone,
   siteUrl,
-  startingPrice,
   team,
   whatsappMessage,
   works,
@@ -16,7 +14,7 @@ import {
 } from "../content/site.ts";
 
 const publicDir = join(import.meta.dirname, "..", "public");
-const swissPrice = /^\d{1,3}('\d{3})*\.-$/;
+const siteFile = readFileSync(join(import.meta.dirname, "..", "content", "site.ts"), "utf8");
 
 function imageSize(file: Buffer): { width: number; height: number } {
   if (file.subarray(1, 4).toString("ascii") === "PNG") {
@@ -52,17 +50,10 @@ function checkScreen(screen: Screen) {
   assert.ok(screen.alt.trim().length > 0, `${screen.src} needs an alt text in French`);
 }
 
-test("every price is written the Swiss way (490.-, 1'900.-)", () => {
-  const prices = [startingPrice, offer.upkeep.price, ...offer.packages.flatMap((pack) => pack.price ?? [])];
-  for (const price of prices) {
-    assert.match(price, swissPrice, `"${price}" should look like 490.- or 1'900.-`);
-  }
-});
-
-test("each package has either a price or a price text, not both", () => {
-  for (const pack of offer.packages) {
-    assert.ok(Boolean(pack.price) !== Boolean(pack.priceText), `${pack.name}: set price or priceText`);
-  }
+test("the site shows no price (given in the meeting instead)", () => {
+  const amount = /\d[\d']*\.-/; // our price notation (490.-); a client's figure in CHF is fine
+  const found = siteFile.split("\n").filter((line) => !line.trimStart().startsWith("//") && amount.test(line));
+  assert.deepEqual(found, [], "remove the amount: prices are given in the meeting, not on the site");
 });
 
 test("the phone number is in international format and the shown numbers match it", () => {

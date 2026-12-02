@@ -627,29 +627,10 @@ main:focus {
   font-size: 16px;
   line-height: 1.5;
 }
-.prix {
-  margin-top: 20px;
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-}
-.prix span {
-  font-size: 16px;
-  color: var(--encre-douce);
-}
-.prix strong {
-  font-size: 40px;
-  font-weight: 500;
-  letter-spacing: -0.03em;
-  line-height: 1;
-}
-.prix strong.devis {
-  font-size: 30px;
-}
 .delai {
   font-size: 15px;
   color: var(--encre-douce);
-  margin-top: 8px;
+  margin-top: 16px;
 }
 .inclus {
   margin-top: 22px;
@@ -683,17 +664,6 @@ main:focus {
 .plus > div + div {
   border-top: 1px solid var(--filet);
 }
-.plus .ligne {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-.plus .ligne strong {
-  font-size: 28px;
-  font-weight: 500;
-  letter-spacing: -0.02em;
-}
 .plus .rdv {
   background: var(--eau);
   border-radius: 0 0 6px 6px;
@@ -701,9 +671,6 @@ main:focus {
 .plus .rdv .btn {
   justify-self: start;
   margin-top: 10px;
-}
-.note-prix {
-  margin-top: 18px;
 }
 @media (min-width: 768px) {
   .formules {

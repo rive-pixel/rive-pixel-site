@@ -14,16 +14,6 @@ export function Offer() {
               <section key={pack.name} className="formule" aria-label={pack.name}>
                 <h3 className="t-h3">{pack.name}</h3>
                 <p className="pour">{pack.forWhom}</p>
-                {pack.price ? (
-                  <p className="prix num">
-                    <span>{offer.fromWord}</span>
-                    <strong>{pack.price}</strong>
-                  </p>
-                ) : (
-                  <p className="prix">
-                    <strong className="devis">{pack.priceText}</strong>
-                  </p>
-                )}
                 <p className="delai">{pack.delay}</p>
                 <ul className="inclus">
                   {pack.includes.map((item) => (
@@ -39,10 +29,7 @@ export function Offer() {
           <div className="plus">
             <div>
               <h3 className="t-h3">{offer.upkeep.name}</h3>
-              <p className="ligne num">
-                <strong>{offer.upkeep.price}</strong>
-                <span className="t-small">{offer.upkeep.per}</span>
-              </p>
+              <p className="t-small">{offer.upkeep.per}</p>
               <p className="t-small">{offer.upkeep.text}</p>
             </div>
             <div className="rdv">
@@ -52,7 +39,6 @@ export function Offer() {
             </div>
           </div>
         </div>
-        <p className="note-prix t-small">{offer.note}</p>
       </div>
     </section>
   );
