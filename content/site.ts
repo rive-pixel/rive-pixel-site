@@ -259,9 +259,10 @@ export const method = {
 export const team = {
   title: "Équipe",
   lead: "Deux personnes, à Genève. Danny est votre contact.",
-  // The large panel, built around the phone number.
+  // The large panel, built around the phone number (portrait in public/team/).
   contactPerson: {
     name: "Danny Petitguyot",
+    portrait: { src: "/team/danny-petitguyot.jpg", width: 1254, height: 1254, alt: "Danny Petitguyot" },
     role: "C’est lui qui vous répond et vous rencontre.",
     note: "Le premier rendez-vous est gratuit : 30 minutes, à Genève ou en vidéo.",
   },

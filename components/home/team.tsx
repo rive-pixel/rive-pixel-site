@@ -12,19 +12,31 @@ export function Team() {
         <SectionHead id="equipe" title={team.title} lead={team.lead} />
         <div className="equipe">
           <div className="personne danny">
-            <div className="haut">
-              <h3 className="t-h3 nom-contact">{contactPerson.name}</h3>
-              <p className="role">{contactPerson.role}</p>
-            </div>
-            <div>
-              <a className="tel num" href={telHref}>
-                {phone.international}
-              </a>
-              <div className="actions">
-                <WhatsAppLink className="btn btn-plein" label={labels.whatsapp} />
-                <CallLink className="btn btn-trait" label={labels.call} />
+            <Image
+              src={contactPerson.portrait.src}
+              width={contactPerson.portrait.width}
+              height={contactPerson.portrait.height}
+              alt={contactPerson.portrait.alt}
+              sizes="(min-width: 1100px) 260px, 35vw"
+            />
+            <div className="contenu">
+              <div className="haut">
+                <h3 className="t-h3 nom-contact">{contactPerson.name}</h3>
+                <p className="role">{contactPerson.role}</p>
               </div>
-              <p className="t-small">{contactPerson.note}</p>
+              <div>
+                <a className="tel num" href={telHref}>
+                  {phone.international}
+                </a>
+                <div className="actions">
+                  <WhatsAppLink
+                    className="btn btn-plein"
+                    label={labels.whatsapp}
+                  />
+                  <CallLink className="btn btn-trait" label={labels.call} />
+                </div>
+                <p className="t-small">{contactPerson.note}</p>
+              </div>
             </div>
           </div>
           <div className="personne amine">

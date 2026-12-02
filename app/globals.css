@@ -810,6 +810,17 @@ main:focus {
 }
 .danny {
   background: var(--eau);
+  display: grid;
+  overflow: hidden;
+}
+.danny img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+.danny .contenu {
   padding: 32px 24px;
   display: flex;
   flex-direction: column;
@@ -830,6 +841,7 @@ main:focus {
   letter-spacing: -0.025em;
   text-decoration: none;
   line-height: 1.1;
+  white-space: nowrap;
 }
 .danny .tel:hover {
   color: var(--lien);
@@ -871,7 +883,13 @@ main:focus {
     gap: 32px;
   }
   .danny {
-    padding: 44px 48px;
+    grid-template-columns: 34% 1fr;
+  }
+  .danny img {
+    aspect-ratio: auto;
+  }
+  .danny .contenu {
+    padding: 44px 40px;
   }
   .danny .haut {
     display: grid;
