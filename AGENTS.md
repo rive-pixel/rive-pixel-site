@@ -38,6 +38,7 @@ Almost everything is in **`content/site.ts`**. Components in `components/` only 
 | Legal notice, privacy page | `content/site.ts`: `legalNotice`, `privacy` (update the `updated` date) |
 | Google title and description | `content/site.ts`: `seo` |
 | Site address (after buying a domain) | `content/site.ts`: `siteUrl` |
+| QR-code page `/qr` (shown on a phone to a shop owner; follows `siteUrl` by itself) | `content/site.ts`: `qrPage` |
 | Colours, fonts, spacing | `app/globals.css`, only if asked (see `brand/README.md`) |
 | Social preview image | `app/opengraph-image.tsx` (generated from the content) |
 | Favicon | `app/icon.svg`, `app/apple-icon.tsx` |

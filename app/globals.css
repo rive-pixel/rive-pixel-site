@@ -1110,6 +1110,34 @@ main:focus {
   }
 }
 
+/* ---------- /qr: the code shown to a shop owner on a phone ---------- */
+.qr {
+  padding: 32px 0 80px;
+  border-bottom: 1px solid var(--filet);
+}
+.qr .wrap {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  text-align: center;
+}
+.qr-code {
+  width: min(100%, 360px);
+  height: auto;
+  border-radius: 6px;
+  /* Always dark on white, also in dark mode: phone cameras read it best. */
+  background: #ffffff;
+  box-shadow: var(--ombre);
+}
+.qr-adresse {
+  margin: 0;
+  font-weight: 500;
+}
+.qr .t-lead {
+  max-width: 22em;
+  color: var(--encre-douce);
+}
+
 /* ---------- The one moment of motion: first load of the hero ---------- */
 @media (prefers-reduced-motion: no-preference) {
   .hero-texte > * {

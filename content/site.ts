@@ -382,3 +382,11 @@ export const notFound = {
   text: "L’adresse est peut-être mal écrite, ou la page a changé de place.",
   button: "Retour à l’accueil",
 };
+
+// The page /qr, shown on Danny's or Amine's phone to a shop owner, who scans it to open the site.
+// Not linked from the site and not indexed. The code always points to `siteUrl`.
+export const qrPage = {
+  title: "Scannez pour voir notre site",
+  text: "Ouvrez l’appareil photo de votre téléphone et visez le code.",
+  alt: "QR-code qui ouvre le site de rive & pixel",
+};
